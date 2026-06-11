@@ -1,0 +1,5 @@
+# database/.gitkeep
+# The mental_health.db file is created automatically when the backend starts.
+# Do NOT commit .db files to version control.
+# Add the following line to your .gitignore:
+#   database/*.db
